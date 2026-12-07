@@ -306,5 +306,77 @@
     "published_at": "2025-03-31",
     "status": "qualified",
     "verification_mode": "web_direct"
+  },
+  {
+    "id": "source_dunkerque_20261207_2",
+    "title": "Ce projet XXL de data center fait débat sur la Côte d’Opale : il suscite déjà des inquiétudes",
+    "publisher": "Nord Littoral",
+    "url": "https://www.nordlittoral.fr/304486/article/2026-11-18/ce-projet-xxl-de-data-center-fait-debat-sur-la-cote-d-opale-il-suscite-deja-des",
+    "source_type": "press_article",
+    "published_at": "2026-11-18",
+    "status": "qualified",
+    "verification_mode": "excerpt_excel",
+    "provenance": "MAJ - Dunkerque - 07-12-2026.xlsx, ligne 2",
+    "accessed_at": null
+  },
+  {
+    "id": "source_dunkerque_20261207_3",
+    "title": "Data centers : un mouvement de contestation s’organise dans le Dunkerquois",
+    "publisher": "Nord Littoral",
+    "url": "https://www.nordlittoral.fr/303970/article/2026-11-13/data-centers-un-mouvement-de-contestation-s-organise-dans-le-dunkerquois",
+    "source_type": "press_article",
+    "published_at": "2026-11-13",
+    "status": "qualified",
+    "verification_mode": "excerpt_excel",
+    "provenance": "MAJ - Dunkerque - 07-12-2026.xlsx, ligne 3",
+    "accessed_at": null
+  },
+  {
+    "id": "source_dunkerque_20261207_4",
+    "title": "Benoît Berteloot",
+    "publisher": "Espaces tourisme & loisirs",
+    "url": "https://www.tourisme-espaces.com/portraits/20261103-1869-benoit-berteloot-est-le-directeur-de-l-office-de-tourisme-et-des-congres-communautaires-otcc-de-dunkerque",
+    "source_type": "press_article",
+    "published_at": "2026-11-03",
+    "status": "qualified",
+    "verification_mode": "full_text_excel",
+    "provenance": "MAJ - Dunkerque - 07-12-2026.xlsx, ligne 4",
+    "accessed_at": null
+  },
+  {
+    "id": "source_dunkerque_20261207_campaign",
+    "title": "Journées européennes d’action des 6 et 7 novembre 2026",
+    "publisher": "Stop Dirty Data Centres",
+    "url": "https://stopdirtydatacentres.eu/",
+    "source_type": "primary_actor_document",
+    "published_at": null,
+    "status": "qualified",
+    "verification_mode": "web_direct",
+    "provenance": "Recherche complémentaire du 7 décembre 2026",
+    "accessed_at": "2026-12-07"
+  },
+  {
+    "id": "source_dunkerque_20261207_greenvoice",
+    "title": "Découverte du site dataCenter SoftBank Schneider Electric",
+    "publisher": "GreenVoice",
+    "url": "https://agir.greenvoice.fr/events/decouverte-du-site-datacenter-softbank-schneider-electric",
+    "source_type": "primary_event_announcement",
+    "published_at": null,
+    "status": "qualified",
+    "verification_mode": "web_direct",
+    "provenance": "Recherche complémentaire du 7 décembre 2026",
+    "accessed_at": "2026-12-07"
+  },
+  {
+    "id": "source_dunkerque_20261207_motion",
+    "title": "Pour un moratoire régional sur les projets de data centers",
+    "publisher": "Les Écologistes Hauts-de-France",
+    "url": "https://lesecologisteshdf.fr/deliberation/pour-un-moratoire-regional-sur-les-projets-de-data-centers/",
+    "source_type": "primary_actor_document",
+    "published_at": "2026-11-12",
+    "status": "qualified",
+    "verification_mode": "web_direct",
+    "provenance": "Recherche complémentaire du 7 décembre 2026",
+    "accessed_at": "2026-12-07"
   }
 ]

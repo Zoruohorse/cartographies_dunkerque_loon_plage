@@ -4,7 +4,7 @@
     "type": "project",
     "name": "Data center SoftBank — Loon-Plage / Dunkerque",
     "short_name": "Data center SoftBank Loon-Plage Dunkerque",
-    "description": "Projet de centre de calcul de SoftBank à Loon-Plage. La presse régionale évoque une montée progressive jusqu’à environ 1,3 GW pour le site ; ce chiffre prévisionnel ne doit pas être confondu avec la pré-réservation RTE de 1 300 MW sur la Zone Industries Avenir. La procédure de concertation CNDP englobe aussi le raccordement THT et les aménagements hydrauliques et routiers.",
+    "description": "Projet de centre de calcul de SoftBank à Loon-Plage. La presse régionale évoque une montée progressive jusqu’à environ 1,3 GW pour le site ; ce chiffre prévisionnel ne doit pas être confondu avec la pré-réservation RTE de 1 300 MW sur la Zone Industries Avenir. La procédure de concertation CNDP englobe aussi le raccordement THT et les aménagements hydrauliques et routiers. En novembre, un premier rassemblement local est rapporté ; les participants et l'ampleur de la mobilisation restent à documenter.",
     "roles": [
       {
         "label": "Projet central"
@@ -14,7 +14,7 @@
       "project"
     ],
     "display_in_cards": false,
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0002",
@@ -398,7 +398,7 @@
     "type": "entity",
     "name": "Consommation électrique",
     "short_name": "Consommation électrique",
-    "description": "Le projet est extrêmement consommateur d’électricité, ce qui constitue un enjeu central du débat sur les data centers IA.",
+    "description": "Les besoins électriques et une saturation possible du réseau constituent des préoccupations rapportées par Nord Littoral ; aucune saturation effectivement constatée à Loon-Plage n'est établie.",
     "roles": [
       {
         "label": "Points de vigilance / griefs"
@@ -408,14 +408,14 @@
       "vigilance"
     ],
     "display_in_cards": false,
-    "updated_at": "2026-10-09"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0025",
     "type": "entity",
     "name": "Consommation d’eau",
     "short_name": "Consommation d’eau",
-    "description": "Le refroidissement des centres de données interroge sur la disponibilité de la ressource en eau, même si le territoire met en avant des solutions industrielles.",
+    "description": "Les besoins en eau constituent un sujet de débat local rapporté par Nord Littoral ; aucun volume de prélèvement propre au site n'est fourni par le chapeau.",
     "roles": [
       {
         "label": "Points de vigilance / griefs"
@@ -425,7 +425,7 @@
       "vigilance"
     ],
     "display_in_cards": false,
-    "updated_at": "2026-10-09"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0026",
@@ -481,9 +481,9 @@
   {
     "id": "actor_0029",
     "type": "issue",
-    "name": "Mobilisations nationales — opposition locale à suivre",
-    "short_name": "Opposition nationale / locale",
-    "description": "La Lettre indique en septembre 2026 que FNE et Les Amis de la Terre envisagent des recours contre le projet SoftBank à Dunkerque. Aucune procédure formelle déposée ni collectif local autonome n’est établi dans le corpus.",
+    "name": "Émergence d’une contestation locale et recours envisagés",
+    "short_name": "Mobilisation locale / recours",
+    "description": "La Lettre rapporte en septembre des recours envisagés par FNE et Les Amis de la Terre. Une action de découverte du site est annoncée le 6 novembre, et Nord Littoral rapporte le 13 novembre un premier rassemblement local. Aucun recours déposé, effectif vérifié, ni collectif autonome pérenne identifié.",
     "roles": [
       {
         "label": "Vigilance sur la structuration des oppositions"
@@ -493,7 +493,7 @@
       "vigilance"
     ],
     "display_in_cards": false,
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0030",
@@ -1158,5 +1158,90 @@
     ],
     "display_in_cards": true,
     "updated_at": "2026-11-04"
+  },
+  {
+    "id": "actor_dunkerque_stop_dirty",
+    "type": "organization",
+    "name": "Stop Dirty Data Centres",
+    "short_name": "Stop Dirty Data Centres",
+    "description": "Coalition européenne opposée à l'expansion des grands data centers ; son calendrier annonce une action de découverte du site SoftBank–Schneider à Loon-Plage le 6 novembre. Nord Littoral rapporte ensuite un rassemblement. Aucun organisateur local ni affiliation individuelle établis.",
+    "roles": [
+      {
+        "label": "Mobilisation ou débat public"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_dunkerque_ecologistes_hdf",
+    "type": "organization",
+    "name": "Délégation écologiste — Pour le Climat et Pour l’Emploi",
+    "short_name": "Délégation écologiste — Pour le Climat et Pour l’Emploi",
+    "description": "Dépose le 12 novembre une motion demandant un moratoire sur le soutien régional aux grands data centers, citant notamment la mobilisation à Loon-Plage. Motion rejetée ; opposition au soutien régional, non interdiction locale acquise.",
+    "roles": [
+      {
+        "label": "Mobilisation ou débat public"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_dunkerque_katy_vuylsteker",
+    "type": "person",
+    "name": "Katy Vuylsteker",
+    "short_name": "Katy Vuylsteker",
+    "description": "Conseillère régionale écologiste qui défend le moratoire régional le 12 novembre et cite Loon-Plage parmi les territoires où les habitants questionnent les projets. Critique explicite de la politique régionale ; refus individuel absolu du seul site non établi.",
+    "roles": [
+      {
+        "label": "Mobilisation ou débat public"
+      }
+    ],
+    "categories": [
+      "elus-opp"
+    ],
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_dunkerque_berteloot",
+    "type": "person",
+    "name": "Benoît Berteloot",
+    "short_name": "Benoît Berteloot",
+    "description": "Directeur de l'office de tourisme et des congrès communautaires depuis le 1er septembre 2026. Souhaite valoriser la transformation économique du Dunkerquois, notamment ses data centers, dans une stratégie d'attractivité ; aucun rôle ni position explicite sur le campus SoftBank.",
+    "roles": [
+      {
+        "label": "Attractivité territoriale — contexte"
+      }
+    ],
+    "categories": [
+      "porteurs"
+    ],
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "actor_dunkerque_otcc",
+    "type": "organization",
+    "name": "Office de tourisme et des congrès communautaires (OTCC) de Dunkerque",
+    "short_name": "Office de tourisme et des congrès communautaires (OTCC) de Dunkerque",
+    "description": "Structure de promotion touristique et événementielle à l'échelle de la communauté urbaine, appelée à valoriser les transformations industrielles du territoire. Aucun rôle spécifique dans la réalisation ou l'acceptabilité du centre de calcul établi.",
+    "roles": [
+      {
+        "label": "Attractivité territoriale — contexte"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "display_in_cards": true,
+    "updated_at": "2026-12-07"
   }
 ]

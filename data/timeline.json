@@ -941,5 +941,126 @@
     "stance_recorded": "unknown",
     "statement_kind": "premiere_apparition_documentaire_non_premiere_prise_de_position",
     "source_published_at": "2026-10-15"
+  },
+  {
+    "id": "timeline_actor_dunkerque_berteloot",
+    "actor_id": "actor_dunkerque_berteloot",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-03",
+    "date_precision": "day",
+    "category": "entreprises",
+    "scope": "indirect",
+    "source_ids": [
+      "source_dunkerque_20261207_4"
+    ],
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_4"
+    ],
+    "status": "confirmed",
+    "confidence": "high",
+    "date_kind": "publication_or_press_release_date",
+    "date_basis": "Date de publication du portrait, distincte de la prise de fonction du 1er septembre.",
+    "summary": "Directeur de l'office de tourisme et des congrès communautaires depuis le 1er septembre 2026. Souhaite valoriser la transformation économique du Dunkerquois, notamment ses data centers, dans une stratégie d'attractivité ; aucun rôle ni position explicite sur le campus SoftBank.",
+    "stance_recorded": "unknown",
+    "statement_kind": "premiere_apparition_documentaire_non_premiere_prise_de_position",
+    "source_published_at": "2026-11-03"
+  },
+  {
+    "id": "timeline_actor_dunkerque_otcc",
+    "actor_id": "actor_dunkerque_otcc",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-03",
+    "date_precision": "day",
+    "category": "entreprises",
+    "scope": "indirect",
+    "source_ids": [
+      "source_dunkerque_20261207_4"
+    ],
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_4"
+    ],
+    "status": "confirmed",
+    "confidence": "high",
+    "date_kind": "publication_or_press_release_date",
+    "date_basis": "Date de publication du portrait, distincte de la prise de fonction du 1er septembre.",
+    "summary": "Structure de promotion touristique et événementielle à l'échelle de la communauté urbaine, appelée à valoriser les transformations industrielles du territoire. Aucun rôle spécifique dans la réalisation ou l'acceptabilité du centre de calcul établi.",
+    "stance_recorded": "unknown",
+    "statement_kind": "premiere_apparition_documentaire_non_premiere_prise_de_position",
+    "source_published_at": "2026-11-03"
+  },
+  {
+    "id": "timeline_actor_dunkerque_stop_dirty",
+    "actor_id": "actor_dunkerque_stop_dirty",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-06",
+    "date_precision": "day",
+    "category": "experts",
+    "scope": "direct",
+    "source_ids": [
+      "source_dunkerque_20261207_campaign",
+      "source_dunkerque_20261207_greenvoice",
+      "source_dunkerque_20261207_3",
+      "source_dunkerque_20261207_motion"
+    ],
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_campaign",
+      "evidence_dunkerque_20261207_greenvoice",
+      "evidence_dunkerque_20261207_3",
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "status": "confirmed",
+    "confidence": "medium",
+    "date_kind": "announced_event_date",
+    "date_basis": "Date annoncée de l'action dans le calendrier ; occurrence rapportée ensuite, sans identité des participants.",
+    "summary": "Coalition européenne opposée à l'expansion des grands data centers ; son calendrier annonce une action de découverte du site SoftBank–Schneider à Loon-Plage le 6 novembre. Nord Littoral rapporte ensuite un rassemblement. Aucun organisateur local ni affiliation individuelle établis.",
+    "stance_recorded": "opposed",
+    "statement_kind": "premiere_apparition_documentaire_non_premiere_prise_de_position",
+    "source_published_at": null
+  },
+  {
+    "id": "timeline_actor_dunkerque_ecologistes_hdf",
+    "actor_id": "actor_dunkerque_ecologistes_hdf",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-12",
+    "date_precision": "day",
+    "category": "experts",
+    "scope": "direct",
+    "source_ids": [
+      "source_dunkerque_20261207_motion"
+    ],
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "status": "confirmed",
+    "confidence": "high",
+    "date_kind": "documented_public_statement_date",
+    "date_basis": "Date de séance du conseil régional publiée par la délégation écologiste.",
+    "summary": "Dépose le 12 novembre une motion demandant un moratoire sur le soutien régional aux grands data centers, citant notamment la mobilisation à Loon-Plage. Motion rejetée ; opposition au soutien régional, non interdiction locale acquise.",
+    "stance_recorded": "opposed",
+    "statement_kind": "premiere_apparition_documentaire_non_premiere_prise_de_position",
+    "source_published_at": "2026-11-12"
+  },
+  {
+    "id": "timeline_actor_dunkerque_katy_vuylsteker",
+    "actor_id": "actor_dunkerque_katy_vuylsteker",
+    "event_type": "first_documented_appearance",
+    "date": "2026-11-12",
+    "date_precision": "day",
+    "category": "elus",
+    "scope": "direct",
+    "source_ids": [
+      "source_dunkerque_20261207_motion"
+    ],
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "status": "confirmed",
+    "confidence": "high",
+    "date_kind": "documented_public_statement_date",
+    "date_basis": "Date de séance du conseil régional publiée par la délégation écologiste.",
+    "summary": "Conseillère régionale écologiste qui défend le moratoire régional le 12 novembre et cite Loon-Plage parmi les territoires où les habitants questionnent les projets. Critique explicite de la politique régionale ; refus individuel absolu du seul site non établi.",
+    "stance_recorded": "neutral",
+    "statement_kind": "premiere_apparition_documentaire_non_premiere_prise_de_position",
+    "source_published_at": "2026-11-12"
   }
 ]

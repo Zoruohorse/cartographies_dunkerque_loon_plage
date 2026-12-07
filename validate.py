@@ -57,7 +57,7 @@ for item in timeline:
  else:errors.append('Évolution : périmètre absent '+item['id'])
  try:
   dt=date.fromisoformat(item['date'])
-  if dt>date(2026,11,9) or item.get('date_precision')!='day':errors.append('Évolution : date future/imprécise '+item['id'])
+  if dt>date.fromisoformat(m['last_updated']) or item.get('date_precision')!='day':errors.append('Évolution : date future/imprécise '+item['id'])
  except (ValueError,TypeError):
   errors.append('Évolution : date mal formée '+item['id'])
  if not item.get('source_ids') or not item.get('evidence_ids'):errors.append('Évolution : preuve absente '+item['id'])
@@ -70,7 +70,7 @@ for item in timeline:
 html=(root/'apps/cards/index.html').read_text(encoding='utf-8')
 for tab in ('carto','griefs','watch','evolution'):
  if f'data-tab="{tab}"' not in html or f'id="tab-{tab}"' not in html:errors.append('Onglet introuvable : '+tab)
-if len(timeline)!=41 or direct!=23 or indirect!=18:errors.append('Répartition inattendue du jeu d’entrée 2026-11-09')
+if direct+indirect!=len(timeline):errors.append('Répartition incohérente des périmètres')
 for path in ('assets/js/evolution.js','assets/css/evolution.css'):
  if not (root/path).is_file():errors.append('Fichier évolution manquant : '+path)
 loader=(root/'assets/js/data-loader.js').read_text(encoding='utf-8')

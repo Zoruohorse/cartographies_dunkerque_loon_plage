@@ -637,5 +637,71 @@
     "accessed_at": "2026-11-09",
     "verification_mode": "source_date_and_scope_qualified",
     "location": "Premier repère documentaire du corpus"
+  },
+  {
+    "id": "evidence_dunkerque_20261207_2",
+    "type": "reported_summary",
+    "text": "Le chapeau indique que le projet de Loon-Plage nourrit des débats sur les besoins électriques, la consommation d'eau et la saturation possible du réseau. Il ne chiffre pas les consommations ni ne nomme les personnes exprimant ces préoccupations.",
+    "source_id": "source_dunkerque_20261207_2",
+    "source_status": "qualified",
+    "published_at": "2026-11-18",
+    "accessed_at": null,
+    "location": "Classeur, ligne 2 (chapeau seulement)",
+    "verification_mode": "excerpt_excel"
+  },
+  {
+    "id": "evidence_dunkerque_20261207_3",
+    "type": "reported_summary",
+    "text": "Le chapeau rapporte un premier rassemblement sur le site envisagé à Loon-Plage par SoftBank et Schneider Electric, marquant l'émergence de la contestation dunkerquoise. Il évoque près de vingt projets régionaux. Date exacte du rassemblement, noms, effectif et revendications propres non précisés.",
+    "source_id": "source_dunkerque_20261207_3",
+    "source_status": "qualified",
+    "published_at": "2026-11-13",
+    "accessed_at": null,
+    "location": "Classeur, ligne 3 (chapeau seulement)",
+    "verification_mode": "excerpt_excel"
+  },
+  {
+    "id": "evidence_dunkerque_20261207_4",
+    "type": "reported_summary",
+    "text": "Benoît Berteloot dirige l'OTCC depuis le 1er septembre 2026 ; il veut valoriser la transformation industrielle et économique du Dunkerquois, dont les data centers, dans la stratégie d'attractivité et de tourisme d'affaires. Aucun rôle opérationnel ni soutien explicite au seul campus de Loon-Plage n'est établi.",
+    "source_id": "source_dunkerque_20261207_4",
+    "source_status": "qualified",
+    "published_at": "2026-11-03",
+    "accessed_at": null,
+    "location": "Classeur, ligne 4 (texte fourni)",
+    "verification_mode": "full_text_excel"
+  },
+  {
+    "id": "evidence_dunkerque_20261207_campaign",
+    "type": "reported_summary",
+    "text": "Le calendrier de la coalition anti-data centers recense une découverte du site SoftBank–Schneider à Loon-Plage le 6 novembre. L'organisateur local n'est pas nommé dans cette entrée. Cette annonce atteste un lien avec la campagne, pas une affiliation formelle ni la participation de chaque membre de la coalition.",
+    "source_id": "source_dunkerque_20261207_campaign",
+    "source_status": "qualified",
+    "published_at": null,
+    "accessed_at": "2026-12-07",
+    "location": "Page publique consultée le 7 décembre",
+    "verification_mode": "web_direct"
+  },
+  {
+    "id": "evidence_dunkerque_20261207_greenvoice",
+    "type": "reported_summary",
+    "text": "La fiche d'événement annonce une découverte du site de Loon-Plage le vendredi 6 novembre 2026. La fiche ne précise pas le nombre de participants, l'identité de l'organisateur ni les conclusions ; Nord Littoral rapporte ensuite un premier rassemblement.",
+    "source_id": "source_dunkerque_20261207_greenvoice",
+    "source_status": "qualified",
+    "published_at": null,
+    "accessed_at": "2026-12-07",
+    "location": "Page publique consultée le 7 décembre",
+    "verification_mode": "web_direct"
+  },
+  {
+    "id": "evidence_dunkerque_20261207_motion",
+    "type": "reported_summary",
+    "text": "La motion de la délégation écologiste du groupe Pour le Climat et Pour l'Emploi, débattue le 12 novembre et indiquée comme rejetée, cite Loon-Plage parmi les actions des 6–8 novembre. Elle demande de suspendre le soutien régional aux projets de plus de 1 MW (exceptions examinées au cas par cas), un moratoire national et une évaluation publique par RTE. Katy Vuylsteker défend la motion et cite Loon-Plage ; il s'agit d'une demande régionale, non d'une interdiction adoptée ni d'un refus individuel absolu du site.",
+    "source_id": "source_dunkerque_20261207_motion",
+    "source_status": "qualified",
+    "published_at": "2026-11-12",
+    "accessed_at": "2026-12-07",
+    "location": "Page publique consultée le 7 décembre",
+    "verification_mode": "web_direct"
   }
 ]

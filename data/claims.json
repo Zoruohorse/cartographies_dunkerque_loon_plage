@@ -628,5 +628,93 @@
     "valid_from": null,
     "valid_to": null,
     "updated_at": "2026-11-04"
+  },
+  {
+    "id": "claim_actor_dunkerque_stop_dirty",
+    "subject_id": "actor_dunkerque_stop_dirty",
+    "project_id": "project_dunkerque",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Coalition européenne opposée à l'expansion des grands data centers ; son calendrier annonce une action de découverte du site SoftBank–Schneider à Loon-Plage le 6 novembre. Nord Littoral rapporte ensuite un rassemblement. Aucun organisateur local ni affiliation individuelle établis.",
+    "certainty": "medium",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_campaign",
+      "evidence_dunkerque_20261207_greenvoice",
+      "evidence_dunkerque_20261207_3",
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_dunkerque_ecologistes_hdf",
+    "subject_id": "actor_dunkerque_ecologistes_hdf",
+    "project_id": "project_dunkerque",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Dépose le 12 novembre une motion demandant un moratoire sur le soutien régional aux grands data centers, citant notamment la mobilisation à Loon-Plage. Motion rejetée ; opposition au soutien régional, non interdiction locale acquise.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_dunkerque_katy_vuylsteker",
+    "subject_id": "actor_dunkerque_katy_vuylsteker",
+    "project_id": "project_dunkerque",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "neutral",
+    "summary": "Conseillère régionale écologiste qui défend le moratoire régional le 12 novembre et cite Loon-Plage parmi les territoires où les habitants questionnent les projets. Critique explicite de la politique régionale ; refus individuel absolu du seul site non établi.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_dunkerque_berteloot",
+    "subject_id": "actor_dunkerque_berteloot",
+    "project_id": "project_dunkerque",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Directeur de l'office de tourisme et des congrès communautaires depuis le 1er septembre 2026. Souhaite valoriser la transformation économique du Dunkerquois, notamment ses data centers, dans une stratégie d'attractivité ; aucun rôle ni position explicite sur le campus SoftBank.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_4"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_dunkerque_otcc",
+    "subject_id": "actor_dunkerque_otcc",
+    "project_id": "project_dunkerque",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Structure de promotion touristique et événementielle à l'échelle de la communauté urbaine, appelée à valoriser les transformations industrielles du territoire. Aucun rôle spécifique dans la réalisation ou l'acceptabilité du centre de calcul établi.",
+    "certainty": "high",
+    "status": "attributed_or_documented",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_4"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
   }
 ]

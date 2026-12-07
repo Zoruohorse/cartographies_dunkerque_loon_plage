@@ -2,11 +2,17 @@
   "griefs": [
     {
       "title": "⚡ Consommation électrique",
-      "text": "Le projet est extrêmement consommateur d’électricité, ce qui constitue un enjeu central du débat sur les data centers IA."
+      "text": "Le chapeau de Nord Littoral du 18 novembre rapporte des inquiétudes sur les besoins électriques et une saturation possible du réseau ; aucune saturation spécifique constatée n'est établie.",
+      "evidence_ids": [
+        "evidence_dunkerque_20261207_2"
+      ]
     },
     {
       "title": "💧 Consommation d’eau",
-      "text": "Le refroidissement des centres de données interroge sur la disponibilité de la ressource en eau, même si le territoire met en avant des solutions industrielles."
+      "text": "Le chapeau de Nord Littoral du 18 novembre rapporte des interrogations sur les besoins hydriques ; aucun volume propre au site n'est documenté dans cet extrait.",
+      "evidence_ids": [
+        "evidence_dunkerque_20261207_2"
+      ]
     },
     {
       "title": "💼 Faible intensité en emplois",
@@ -21,8 +27,16 @@
       "text": "Critique générale sur le risque que l’énergie et les ressources soient accaparées par des infrastructures détenues par des capitaux étrangers."
     },
     {
-      "title": "👥 Recours envisagés et mobilisation locale à documenter",
-      "text": "Selon La Lettre (25 septembre 2026), FNE et Les Amis de la Terre envisagent des recours contre le programme SoftBank à Dunkerque. Aucune preuve d’un recours déposé ni d’un collectif local autonome opposé au centre de calcul n’a été identifiée dans le corpus."
+      "title": "👥 Premiers signes de mobilisation locale et recours envisagés",
+      "text": "La Lettre rapporte en septembre des recours envisagés par FNE et Les Amis de la Terre. Une action de découverte du site est annoncée le 6 novembre, et Nord Littoral rapporte le 13 novembre un premier rassemblement local. Aucun recours déposé, effectif vérifié, ni collectif autonome pérenne identifié.",
+      "evidence_ids": [
+        "evidence_dunkerque_20261207_3",
+        "evidence_dunkerque_20261207_campaign",
+        "evidence_dunkerque_20261207_greenvoice",
+        "evidence_dunkerque_20261207_motion",
+        "evidence_0041",
+        "evidence_0042"
+      ]
     },
     {
       "title": "🏰 Débat sur la souveraineté",
@@ -43,10 +57,17 @@
     {
       "title": "🤝 Licence sociale à construire",
       "text": "Le gouvernement reconnaît le risque d’une opposition citoyenne et demande aux opérateurs de démontrer concrètement les bénéfices locaux."
+    },
+    {
+      "title": "🏛️ Motion régionale de moratoire",
+      "text": "Le 12 novembre la délégation écologiste propose de suspendre le soutien régional aux grands data centers et demande une évaluation publique de la capacité du réseau par RTE. La motion est rejetée. Elle ne modifie pas à elle seule les autorisations ou les règles de raccordement de Loon-Plage.",
+      "evidence_ids": [
+        "evidence_dunkerque_20261207_motion"
+      ]
     }
   ],
   "vigilance": [
-    "<strong>Oppositions organisées :</strong> La Lettre (25 septembre 2026) rapporte que France Nature Environnement (FNE) et Les Amis de la Terre envisagent des recours contre le projet SoftBank à Dunkerque. Ce signal national ne prouve ni le dépôt d'un contentieux ni l'existence d'un collectif de riverains spécifiquement opposé au projet à Loon-Plage.",
+    "<strong>Oppositions organisées :</strong> Un premier rassemblement à Loon-Plage est rapporté le 13 novembre par Nord Littoral ; une action était annoncée le 6 novembre dans le calendrier de Stop Dirty Data Centres. Identifier les organisateurs locaux, les participants, leurs revendications et les suites. Les recours envisagés par FNE et Les Amis de la Terre ne sont pas établis comme déposés.",
     "<strong>Emplois annoncés :</strong> Des analystes, dont Loup Cellard et Sylvain Bersinger, mettent en doute l'intensité en emplois directs de certains data centers après construction ; leurs appréciations nationales ne prouvent pas le bilan d'emplois du projet SoftBank à Loon-Plage.",
     "<strong>Pression électrique potentielle :</strong> La montée vers environ 1,3 GW à Loon-Plage est rapportée comme objectif de SoftBank par la presse régionale. Le besoin final du projet et son arbitrage entre autres usages du réseau restent à distinguer des 1 300 MW temporairement pré-réservés par RTE sur la zone.",
     "<strong>Souveraineté et gouvernance :</strong> L'implantation d'un projet porté par SoftBank soulève des questions de gouvernance et d'accès aux infrastructures ; il n'est pas possible de déduire, de la seule nationalité du groupe, la maîtrise juridique de chaque donnée, du foncier ou de l'exploitation future.",
@@ -59,10 +80,13 @@
     "<strong>Emplois Schneider :</strong> Les 150 emplois minimum annoncés par Olivier Blum concernent l’usine industrielle locale et ne permettent pas d’évaluer les emplois permanents du data center.",
     "<strong>Rôle d’EDF :</strong> La nouvelle ressource documente explicitement EDF à Bouchain, mais pas les conditions exactes de l’approvisionnement du site de Loon-Plage.",
     "<strong>Renforcement du réseau :</strong> Les besoins du bassin nécessitent des investissements à très haute tension, notamment le poste de Flandre maritime à Saint-Georges-sur-l’Aa, dont le calendrier et la capacité disponible doivent être suivis.",
-    "<strong>Acceptabilité à documenter :</strong> Roland Lescure évoque le risque général d'une opposition citoyenne aux centres de données. À Loon-Plage, la désignation de garants CNDP ouvre une procédure de participation, mais ne constitue ni une opposition locale structurée ni un soutien public au projet.",
+    "<strong>Acceptabilité à documenter :</strong> La désignation des garants CNDP et le premier rassemblement local sont deux faits distincts. La mobilisation signalée ne permet pas de mesurer l'opinion des habitants ni de présumer une organisation locale durable.",
     "<strong>Legrand :</strong> Le groupe est identifié comme acteur de la filière nationale, mais aucun contrat ou rôle opérationnel propre à Loon-Plage n’est démontré.",
     "<strong>Concertation CNDP :</strong> Par décision du 7 octobre 2026 (JORF du 15 octobre), Paul Galli et Jean-Michel Stievenard sont nommés garants pour le centre de calcul, le raccordement THT et les aménagements hydrauliques et routiers ; aucune date de réunion locale n'est déduite de cette seule décision.",
-    "<strong>Deux périmètres distincts :</strong> Le site de la Zone Industries Avenir à Loon-Plage (1 300 MW pré-réservés) ne doit pas être fusionné avec la zone Grande Industrie à Bourbourg (700 MW prolongés)."
+    "<strong>Deux périmètres distincts :</strong> Le site de la Zone Industries Avenir à Loon-Plage (1 300 MW pré-réservés) ne doit pas être fusionné avec la zone Grande Industrie à Bourbourg (700 MW prolongés).",
+    "<strong>Moratoire régional :</strong> La motion de la délégation écologiste du 12 novembre est rejetée ; aucune suspension de raccordement ou interdiction d'implantation ne découle de ce vote.",
+    "<strong>Attractivité territoriale :</strong> Benoît Berteloot et l'OTCC évoquent les data centers dans la promotion générale du Dunkerquois. Ils sont classés en contexte indirect, sans soutien spécifique attribué au campus.",
+    "<strong>Limites des extraits de presse :</strong> Les deux articles Nord Littoral ne livrent que leur chapeau. Aucun nombre de manifestants, identité d'organisateur, volume d'eau, ni constat de saturation ne peut être extrapolé."
   ],
   "sources": [
     "<strong>La Tribune :</strong> Relaye les annonces de Choose France et détaille les investissements dans les infrastructures IA.",
@@ -78,6 +102,10 @@
     "<strong>Nord Littoral :</strong> Article du 21 septembre 2026 sur les capacités nouvellement réservées et la progression attendue de la consommation électrique du bassin dunkerquois jusqu’en 2040.",
     "<strong>Le Nouvel Économiste :</strong> Article du 11 septembre 2026 consacré au rapport entre les milliards annoncés par SoftBank et le nombre limité d’emplois directement identifiables, dont 150 au minimum pour l’usine Schneider Electric.",
     "<strong>ReFrance :</strong> Article du 7 septembre 2026 sur l’alerte de Roland Lescure concernant l’acceptabilité sociale, le programme SoftBank dans les Hauts-de-France et le pôle industriel Schneider Electric à Dunkerque.",
-    "<strong>Économie Matin :</strong> Article du 27 août 2026 replaçant le projet dans la déconnexion nationale entre investissements records et faible création nette d’emplois."
+    "<strong>Économie Matin :</strong> Article du 27 août 2026 replaçant le projet dans la déconnexion nationale entre investissements records et faible création nette d’emplois.",
+    "<strong>Nord Littoral (13 et 18 novembre 2026) :</strong> chapeaux sur le premier rassemblement et les enjeux électriques et hydriques ; corps des articles non fourni.",
+    "<strong>Espaces tourisme & loisirs (3 novembre 2026) :</strong> portrait du directeur de l'OTCC, contexte d'attractivité territoriale.",
+    "<strong>Stop Dirty Data Centres / GreenVoice :</strong> annonce d'une action de découverte à Loon-Plage le 6 novembre ; pas de bilan de participation.",
+    "<strong>Les Écologistes Hauts-de-France :</strong> motion régionale du 12 novembre, rejetée, et intervention de Katy Vuylsteker."
   ]
 }

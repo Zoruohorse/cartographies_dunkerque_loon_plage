@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-07",
+  "file": "MAJ - Dunkerque - 07-12-2026.xlsx",
+  "before": {
+    "entities": 68,
+    "claims": 37,
+    "evidence": 59,
+    "relations": 78,
+    "sources": 28,
+    "dated": 41,
+    "direct": 23,
+    "indirect": 18,
+    "griefs": 11,
+    "vigilance": 17
+  },
+  "after": {
+    "entities": 73,
+    "claims": 42,
+    "evidence": 65,
+    "relations": 85,
+    "sources": 34,
+    "dated": 46,
+    "direct": 26,
+    "indirect": 20,
+    "griefs": 12,
+    "vigilance": 20
+  },
+  "resources": [
+    {
+      "line": 2,
+      "origin": "excel",
+      "source_id": "source_dunkerque_20261207_2",
+      "evidence_id": "evidence_dunkerque_20261207_2",
+      "title": "Ce projet XXL de data center fait débat sur la Côte d’Opale : il suscite déjà des inquiétudes",
+      "url": "https://www.nordlittoral.fr/304486/article/2026-11-18/ce-projet-xxl-de-data-center-fait-debat-sur-la-cote-d-opale-il-suscite-deja-des",
+      "verification": "excerpt_excel",
+      "summary": "Le chapeau indique que le projet de Loon-Plage nourrit des débats sur les besoins électriques, la consommation d'eau et la saturation possible du réseau. Il ne chiffre pas les consommations ni ne nomme les personnes exprimant ces préoccupations."
+    },
+    {
+      "line": 3,
+      "origin": "excel",
+      "source_id": "source_dunkerque_20261207_3",
+      "evidence_id": "evidence_dunkerque_20261207_3",
+      "title": "Data centers : un mouvement de contestation s’organise dans le Dunkerquois",
+      "url": "https://www.nordlittoral.fr/303970/article/2026-11-13/data-centers-un-mouvement-de-contestation-s-organise-dans-le-dunkerquois",
+      "verification": "excerpt_excel",
+      "summary": "Le chapeau rapporte un premier rassemblement sur le site envisagé à Loon-Plage par SoftBank et Schneider Electric, marquant l'émergence de la contestation dunkerquoise. Il évoque près de vingt projets régionaux. Date exacte du rassemblement, noms, effectif et revendications propres non précisés."
+    },
+    {
+      "line": 4,
+      "origin": "excel",
+      "source_id": "source_dunkerque_20261207_4",
+      "evidence_id": "evidence_dunkerque_20261207_4",
+      "title": "Benoît Berteloot",
+      "url": "https://www.tourisme-espaces.com/portraits/20261103-1869-benoit-berteloot-est-le-directeur-de-l-office-de-tourisme-et-des-congres-communautaires-otcc-de-dunkerque",
+      "verification": "full_text_excel",
+      "summary": "Benoît Berteloot dirige l'OTCC depuis le 1er septembre 2026 ; il veut valoriser la transformation industrielle et économique du Dunkerquois, dont les data centers, dans la stratégie d'attractivité et de tourisme d'affaires. Aucun rôle opérationnel ni soutien explicite au seul campus de Loon-Plage n'est établi."
+    },
+    {
+      "line": null,
+      "origin": "web_complementaire",
+      "source_id": "source_dunkerque_20261207_campaign",
+      "evidence_id": "evidence_dunkerque_20261207_campaign",
+      "title": "Journées européennes d’action des 6 et 7 novembre 2026",
+      "url": "https://stopdirtydatacentres.eu/",
+      "verification": "web_direct",
+      "summary": "Le calendrier de la coalition anti-data centers recense une découverte du site SoftBank–Schneider à Loon-Plage le 6 novembre. L'organisateur local n'est pas nommé dans cette entrée. Cette annonce atteste un lien avec la campagne, pas une affiliation formelle ni la participation de chaque membre de la coalition."
+    },
+    {
+      "line": null,
+      "origin": "web_complementaire",
+      "source_id": "source_dunkerque_20261207_greenvoice",
+      "evidence_id": "evidence_dunkerque_20261207_greenvoice",
+      "title": "Découverte du site dataCenter SoftBank Schneider Electric",
+      "url": "https://agir.greenvoice.fr/events/decouverte-du-site-datacenter-softbank-schneider-electric",
+      "verification": "web_direct",
+      "summary": "La fiche d'événement annonce une découverte du site de Loon-Plage le vendredi 6 novembre 2026. La fiche ne précise pas le nombre de participants, l'identité de l'organisateur ni les conclusions ; Nord Littoral rapporte ensuite un premier rassemblement."
+    },
+    {
+      "line": null,
+      "origin": "web_complementaire",
+      "source_id": "source_dunkerque_20261207_motion",
+      "evidence_id": "evidence_dunkerque_20261207_motion",
+      "title": "Pour un moratoire régional sur les projets de data centers",
+      "url": "https://lesecologisteshdf.fr/deliberation/pour-un-moratoire-regional-sur-les-projets-de-data-centers/",
+      "verification": "web_direct",
+      "summary": "La motion de la délégation écologiste du groupe Pour le Climat et Pour l'Emploi, débattue le 12 novembre et indiquée comme rejetée, cite Loon-Plage parmi les actions des 6–8 novembre. Elle demande de suspendre le soutien régional aux projets de plus de 1 MW (exceptions examinées au cas par cas), un moratoire national et une évaluation publique par RTE. Katy Vuylsteker défend la motion et cite Loon-Plage ; il s'agit d'une demande régionale, non d'une interdiction adoptée ni d'un refus individuel absolu du site."
+    }
+  ],
+  "decisions": [
+    "Premier rassemblement rapporté, annonce datée du 6 novembre ; pas d'organisateur local identifié ni de collectif pérenne inféré.",
+    "Deux acteurs contextuels d'attractivité, non soutiens du site.",
+    "Motion régionale rejetée ; ne pas confondre avec une restriction réglementaire.",
+    "Les pré-réservations de 1 300 MW et 700 MW restent distinctes.",
+    "Validation référentielle en JS ; date maximale et comptage du validateur Python rendus évolutifs ; rendu navigateur non testé."
+  ],
+  "limitations": [
+    "Deux chapeaux Nord Littoral seulement ; corps des articles non fourni ni consulté.",
+    "Aucun décompte de participants ni identification nominative locale confirmés.",
+    "Pas de nouveau recours ou changement d'autorisation démontré."
+  ]
+}

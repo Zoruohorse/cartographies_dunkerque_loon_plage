@@ -229,30 +229,32 @@
     "source_id": "project_dunkerque",
     "target_id": "actor_0024",
     "type": "associated_with",
-    "summary": "La pré-réservation RTE de 1 300 MW sur Zone Industries Avenir confirme un enjeu électrique territorial ; elle ne vaut pas attribution exclusive à SoftBank.",
+    "summary": "Les besoins électriques et une saturation possible du réseau constituent des préoccupations rapportées par Nord Littoral ; aucune saturation effectivement constatée à Loon-Plage n'est établie.",
     "certainty": "high",
     "status": "qualified_documentary_link_or_explicit_context",
     "evidence_ids": [
+      "evidence_dunkerque_20261207_2",
       "evidence_0014"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0024",
     "source_id": "project_dunkerque",
     "target_id": "actor_0025",
     "type": "associated_with",
-    "summary": "La décision CNDP inclut les aménagements hydrauliques du projet, sans spécifier la consommation d’eau du centre de calcul.",
+    "summary": "Les besoins en eau constituent un sujet de débat local rapporté par Nord Littoral ; aucun volume de prélèvement propre au site n'est fourni par le chapeau.",
     "certainty": "high",
     "status": "qualified_documentary_link_or_explicit_context",
     "evidence_ids": [
+      "evidence_dunkerque_20261207_2",
       "evidence_0035"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0025",
@@ -289,15 +291,19 @@
     "source_id": "project_dunkerque",
     "target_id": "actor_0029",
     "type": "associated_with",
-    "summary": "La Lettre rapporte des recours envisagés par des ONG nationales, sans preuve d’un collectif local structuré ni de recours déposés.",
+    "summary": "La Lettre rapporte en septembre des recours envisagés par FNE et Les Amis de la Terre. Une action de découverte du site est annoncée le 6 novembre, et Nord Littoral rapporte le 13 novembre un premier rassemblement local. Aucun recours déposé, effectif vérifié, ni collectif autonome pérenne identifié.",
     "certainty": "medium",
     "status": "qualified_documentary_link_or_explicit_context",
     "evidence_ids": [
+      "evidence_dunkerque_20261207_3",
+      "evidence_dunkerque_20261207_campaign",
+      "evidence_dunkerque_20261207_greenvoice",
+      "evidence_dunkerque_20261207_motion",
       "evidence_0041"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "relation_0031",
@@ -1173,5 +1179,113 @@
     "valid_to": null,
     "updated_at": "2026-11-04",
     "source_relation_kind": "recours envisagé, non déposé"
+  },
+  {
+    "id": "relation_actor_dunkerque_stop_dirty",
+    "source_id": "actor_dunkerque_stop_dirty",
+    "target_id": "project_dunkerque",
+    "type": "associated_with",
+    "summary": "Coalition européenne opposée à l'expansion des grands data centers ; son calendrier annonce une action de découverte du site SoftBank–Schneider à Loon-Plage le 6 novembre. Nord Littoral rapporte ensuite un rassemblement. Aucun organisateur local ni affiliation individuelle établis.",
+    "certainty": "medium",
+    "status": "qualified_documentary_link_or_explicit_context",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_campaign",
+      "evidence_dunkerque_20261207_greenvoice",
+      "evidence_dunkerque_20261207_3",
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_dunkerque_ecologistes_hdf",
+    "source_id": "actor_dunkerque_ecologistes_hdf",
+    "target_id": "project_dunkerque",
+    "type": "position_on",
+    "summary": "Dépose le 12 novembre une motion demandant un moratoire sur le soutien régional aux grands data centers, citant notamment la mobilisation à Loon-Plage. Motion rejetée ; opposition au soutien régional, non interdiction locale acquise.",
+    "certainty": "high",
+    "status": "qualified_documentary_link_or_explicit_context",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_dunkerque_katy_vuylsteker",
+    "source_id": "actor_dunkerque_katy_vuylsteker",
+    "target_id": "project_dunkerque",
+    "type": "position_on",
+    "summary": "Conseillère régionale écologiste qui défend le moratoire régional le 12 novembre et cite Loon-Plage parmi les territoires où les habitants questionnent les projets. Critique explicite de la politique régionale ; refus individuel absolu du seul site non établi.",
+    "certainty": "high",
+    "status": "qualified_documentary_link_or_explicit_context",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_dunkerque_berteloot",
+    "source_id": "actor_dunkerque_berteloot",
+    "target_id": "project_dunkerque",
+    "type": "associated_with",
+    "summary": "Directeur de l'office de tourisme et des congrès communautaires depuis le 1er septembre 2026. Souhaite valoriser la transformation économique du Dunkerquois, notamment ses data centers, dans une stratégie d'attractivité ; aucun rôle ni position explicite sur le campus SoftBank.",
+    "certainty": "high",
+    "status": "qualified_documentary_link_or_explicit_context",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_4"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_actor_dunkerque_otcc",
+    "source_id": "actor_dunkerque_otcc",
+    "target_id": "project_dunkerque",
+    "type": "associated_with",
+    "summary": "Structure de promotion touristique et événementielle à l'échelle de la communauté urbaine, appelée à valoriser les transformations industrielles du territoire. Aucun rôle spécifique dans la réalisation ou l'acceptabilité du centre de calcul établi.",
+    "certainty": "high",
+    "status": "qualified_documentary_link_or_explicit_context",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_4"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_dunkerque_20261207_berteloot_otcc",
+    "source_id": "actor_dunkerque_berteloot",
+    "target_id": "actor_dunkerque_otcc",
+    "type": "works_for",
+    "summary": "Directeur de l'OTCC depuis le 1er septembre 2026.",
+    "certainty": "high",
+    "status": "qualified_documentary_link_or_explicit_context",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_4"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "relation_dunkerque_20261207_katy_motion",
+    "source_id": "actor_dunkerque_katy_vuylsteker",
+    "target_id": "actor_dunkerque_ecologistes_hdf",
+    "type": "represents",
+    "summary": "Intervention au nom de la délégation écologiste en faveur de la motion régionale.",
+    "certainty": "high",
+    "status": "qualified_documentary_link_or_explicit_context",
+    "evidence_ids": [
+      "evidence_dunkerque_20261207_motion"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
   }
 ]
